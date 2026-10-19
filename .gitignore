@@ -1,0 +1,35 @@
+﻿# Datasets and Large Files (>100MB exceeds GitHub file limit)
+*.parquet
+*.pkl
+dataset/CIC-UNSW-NB15/
+dataset/CICID-2018/
+dataset/CICIDS-2017/
+dataset/CICID-2018_processed/*.parquet
+
+# RQ3 IDS System — dữ liệu sinh ra lúc chạy, không commit
+RQ3_IDS_System/data/*.db
+RQ3_IDS_System/data/*.db-shm
+RQ3_IDS_System/data/*.db-wal
+RQ3_IDS_System/data/*.csv
+RQ3_IDS_System/data/*.log
+RQ3_IDS_System/data/train_stats.json
+RQ3_IDS_System/data/lime_background.npy
+RQ3_IDS_System/data/*.pcap
+RQ3_IDS_System/data/*.pcapng
+
+# Python & Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+RQ3_IDS_System/.venv_capture/
+
+# OS and Office Temp Files
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.pptx
+~$*.xlsx
